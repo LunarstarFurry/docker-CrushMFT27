@@ -1,6 +1,8 @@
-[preview]: https://crushftp.com/assets/img/logo/logo.png "CrushMFT Logo"
-
-![CrushMFT Logo][preview]
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.crushftp.com/assets/brand/crushmft27-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.crushftp.com/assets/brand/crushmft27.svg">
+  <img alt="CrushMFT 27 Logo" src="https://www.crushftp.com/assets/brand/crushmft27.svg" width="320">
+</picture>
 
 # CrushMFT 27 (Alpine)
 
