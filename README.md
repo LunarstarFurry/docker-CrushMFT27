@@ -11,7 +11,7 @@ Share your files securely with FTP, Implicit/Explicit FTPS, SFTP, HTTP, HTTPS, a
 ## Docker Features
 * **Base:** Alpine Linux (`amazoncorretto:25-alpine-jdk`)
 * **CrushMFT 27** (`https://crushftp.com/early27/CrushMFT27.zip`)
-* **Bundled Preview & Media Tools:** `graphicsmagick`, `ghostscript`, `ffmpeg`, `exiftool`, `ttf-dejavu`, `fontconfig`
+* **Bundled Preview & Media Tools:** `imagemagick`, `ghostscript`, `ffmpeg`, `exiftool`, `ttf-dejavu`, `fontconfig`
 * **Non-root execution:** Configurable `PUID` / `PGID` via `su-exec`
 * **Optional Migration:** Set `MIGRATE_FROM` to migrate an existing CrushFTP 8–11 directory on first boot
 

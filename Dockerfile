@@ -8,7 +8,7 @@ RUN apk upgrade --no-cache \
         bash-doc \
         ca-certificates \
         curl \
-        graphicsmagick \
+        imagemagick \
         ghostscript \
         ffmpeg \
         exiftool \
